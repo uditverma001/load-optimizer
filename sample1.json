@@ -1,0 +1,31 @@
+{
+  "truck": {
+    "id": "T1",
+    "maxWeightLbs": 45000,
+    "maxVolumeCuft": 3000
+  },
+  "orders": [
+    {
+      "id": "A",
+      "payoutCents": 150000,
+      "weightLbs": 10000,
+      "volumeCuft": 500,
+      "origin": "LA",
+      "destination": "NYC",
+      "pickupDate": "2025-05-01",
+      "deliveryDate": "2025-05-03",
+      "hazmat": false
+    },
+    {
+      "id": "B",
+      "payoutCents": 90000,
+      "weightLbs": 8000,
+      "volumeCuft": 400,
+      "origin": "Los Angeles",
+      "destination": "New York",
+      "pickupDate": "2025-05-02",
+      "deliveryDate": "2025-05-04",
+      "hazmat": false
+    }
+  ]
+}
